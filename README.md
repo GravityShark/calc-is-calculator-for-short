@@ -16,7 +16,8 @@ for 3 or more groups being compared using anova
    the easiest to use - you can install it how you want but i personally use
    nixos so i just do `nix-shell`
 2. install all the libraries
-   - if you try to run it should just prompt you to install them
+   - if you try to run it should just prompt you to install them and you can
+     install with a single click
    - using my nix-shell it installs that for me
 3. load a csv
    - just open the csv diretly into rstudio
